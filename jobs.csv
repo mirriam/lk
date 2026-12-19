@@ -622,3 +622,47 @@ Phone: +673 234 1862",https://lk.linkedin.com/jobs/view/senior-solutions-archite
 As global leaders in financial indexing, benchmarking and analytic services, we offer unrivalled access to international capital markets. Our high-performance technology solutions enable companies worldwide to access funds for growth and development. And with our Data & Analytics, Capital Markets and Post Trade divisions, we provide a comprehensive, integrated suite of trusted financial market infrastructure services that help our customers pursue—and achieve—their ambitions. 
 
 You can count on our open access model for unparalleled partnership, flexibility, stability, and support across all of our businesses. That’s how we make a difference— ensuring people can meet their potential—worldwide.",https://lk.linkedin.com/jobs/view/analyst-operational-support-market-operations-at-lseg-4483454247,2027-03-19,
+Cloud Security Architect,Full-time,Bachelor's Degree,,"Colombo, Western Province, Sri Lanka",Manufacturing,2026-11-30,2027-03-19,"Why Ansell? Ansell is a world leader in providing superior health and safety protection solutions that enhance human well-being. The world’s need for better protection never stops, so Ansell is constantly researching, developing and investing to manufacture and distribute cutting edge product innovation and technology, marketed under well-known brands that customers trust. Operating in two main business segments, Industrial and Healthcare, Ansell is the market leader that continues to grow, employing 14, 000 people worldwide. For more information about our Company, our People and our Values, please follow the link https://www. ansell. com Ansell is looking for Cloud Security Architectto be based in Port City, Sri Lanka. This position is part of Ansell’s Global Cybersecurity capability and is responsible for defining and governing Saa S security, Zero Trust access, and cloud security architecture across the enterprise. The Cloud Security Architect owns Saa S Security Posture Management (SSPM) and Saa S governance (including OAuth and connected application oversight) and defines secure-by-design access and integration standards for critical platforms such as Salesforce, Microsoft 365, and other strategic Saa S services. The role partners with Infrastructure and Network teams to deliver SSE, SASE, and ZTNA capabilities that reduce attack surface, enable controlled access, and strengthen data exfiltration prevention and detection. What you can expect from Ansell? Work for a world leader in the health and safety protection solutions industry. A secure workplace with competitive remuneration and annual bonus based on own and company performance. Inclusive, collaborative, and supportive work atmosphere. A diverse and international work environment. What your role will be in details? Reporting to the Sr Manager, IT Administration, you will:-1)Saa S Security Governance & Saa S Security Posture Management Ownership.
+
+• Own and govern the Saa S Security Posture Management (SSPM) capability, defining configuration baselines, monitoring requirements, and remediation standards for Saa S environments.
+
+• Establish and enforce governance over connected applications, OAuth integrations, and third-party access to reduce unauthorized data access and integration risks.
+
+• Drive “always-on” audit readiness through automated, continuous compliance monitoring aligned to security standards (continuous control validation vs periodic manual checks). 2)Zero Trust & Secure Access Architecture (SSE/SASE/ZTNA)
+
+• Define and lead the architecture for Zero Trust secure access (SSE/SASE/ZTNA) for priority Saa S and private applications, shifting the organization away from implicit network trust toward continuously validated, identity-centric access.
+
+• Implement access guardrails that reduce attack surface and enforce strict access control including IP allowlisting for Saa S and private apps.
+
+• Partner with Infrastructure/Network teams to integrate secure access patterns into enterprise connectivity, enabling consistent policy enforcement and improved user experience (reduced VPN dependency). 3)Exfiltration Prevention & Detection (Cross-Platform)
+
+• Define and implement controls that improve exfiltration alerting & prevention across Saa S platforms and cloud services (e. g., SIEM + cloud analytics + DLP), to detect anomalies such as burst downloads, unusual egress, and risky app-to-app connections.
+
+• Partner with SOC/monitoring owners to ensure telemetry is actionable and supports faster response through consistent correlation and governance. 4)Cloud Security Architecture (Azure, AWS, GCP)
+
+• Define baseline cloud security controls and reference architectures for Azure, AWS and Google Cloud workloads (identity, network segmentation, private access patterns, logging/monitoring, and policy guardrails).
+
+• Establish secure-by-design patterns for onboarding cloud services and integrations to reduce residual risk in exposed endpoints and interface services. 5)Standards, Roadmaps, and Stakeholder Enablement
+
+• Produce and maintain Zero Trust & Saa S security standards: access, identity, and device trust standards, plus an implementation roadmap and governance model.
+
+• Support security improvement initiatives targeting integration risk, data minimization, and hardening of Saa S/service accounts (in alignment with enterprise governance).
+
+• Communicate security architecture decisions clearly to technical and non-technical stakeholders; contribute to executive-ready security updates when required. What will you bring? Degree in computer science, Cybersecurity, Information Systems, or equivalent experience. Experience in cloud and/or Saa S security architecture within a multi-site enterprise environment. Demonstrated delivery of Zero Trust access patterns (ZTNA/SSE/SASE concepts), identity based controls, and secure access governance. Experience implementing or operating SSPM / Saa S posture and permissions monitoring (App Omni or similar). Experience in facility or utility engineering, preferably in rubber glove, chemical, or process manufacturing industries. Strong grasp of Saa S security configuration, identity and permission models, connected apps/OAuth integration risk, and audit/compliance expectations. Strong understanding of identity-driven security models, conditional access, and least-privilege enforcement in modern Saa S and cloud environments. Ability to translate security architecture into actionable standards (guardrails, onboarding patterns, monitoring requirements) and drive adoption across teams. Effective communication and documentation skills (architecture diagrams, standards, runbooks, stakeholder updates). Fluent in English (written and spoken).",http://www.ansell.com/careers,https://au.linkedin.com/company/ansell,Ansell,https://media.licdn.com/dms/image/v2/C510BAQELQl_ZHE_QYA/company-logo_200_200/company-logo_200_200/0/1631332863754?e=2147483647&v=beta&t=DbDfjiQDS1ZOdbE5vxeWuPdWEeQ-y9OETA6gCUzh5as,Manufacturing,,Public Company,http://www.ansell.com,"Richmond, VIC","Ansell is a global leader in safety solutions and an integrated manufacturer of personal protective equipment (PPE), with a vision of leading the world to a safer future.
+
+Each day, our workforce of over 15,000 people across more than 100 countries designs, manufactures, and markets our world-renowned brands, including HyFlex™, AlphaTec™, BioClean™, GAMMEX™, MICROFLEX™, AnsellGUARDIAN™, Kimtech™, KleenGuard™, and The RightCycle™ Program.
+
+Synonymous with quality and performance, these brands help over 10 million workers and professionals in the healthcare and industrial sectors worldwide stay ahead of everyday workplace challenges.
+
+At Ansell, we are committed to creating safe, respectful, and inclusive work environments. Through our engagement with employees, suppliers, and partners, we have made positive improvements across our entire value chain.
+
+Find out more about us and our products at www.ansell.com.
+
+PERMISO DE PUBLICIDAD No. 253300201B2234 
+CONSULTE A SU MÉDICO
+
+Canales de denuncia:
+
+Ansell: acsas.sagrilaft@ansell.com
+Secretaría Anticorrupción: Línea 157
+Superintendencia de Sociedades: https://www.supersociedades.gov.co/es/web/asuntos-economicos-societarios/denuncias-soborno-transnacional",https://lk.linkedin.com/jobs/view/cloud-security-architect-at-ansell-4501875261,2027-03-19,
