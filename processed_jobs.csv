@@ -14261,3 +14261,80 @@ Central to DataArt’s delivery is Artisyn, its AI-enabled operating model. Arti
 Founded in New York City in 1997, DataArt has grown to 6,000+ engineers across 40+ locations in the US, the UK, Europe, Latin America, India, and the Middle East. Clients include Priceline, Ocado Technology, Legal & General, and Flutter Entertainment. 
 
 For more information, please visit www.dataart.com",https://lk.linkedin.com/jobs/view/data-quality-engineer-senior-at-dataart-4505590602,2027-03-29,,Data Quality Engineer {Senior},"Position overview We are looking for a Senior Data QE Engineer with solid experience in ETL testing and data validation, and strong SQL skills. You will design and run data quality tests, validate pipelines end to end, reconcile source and analytical data, and give engineering and business teams evidence for release decisions. You will also automate comparisons in Python, work with Airflow pipeline runs, and use AWS and Grafana to observe pipeline health. You will use an AI coding assistant to analyze data and author SQL, Python, and quality checks, and you will review generated output before it is used. This position is intended for Colombo-based candidates who are available to work from the office. Responsibilities Own data quality for data moving from source systems into analytical datasets, from test design through execution, investigation, and reporting. Design, implement, and execute data quality tests, and publish quality metrics and dashboards that producing and consuming groups can use. Validate pipelines end to end, covering movement, transformation, completeness, history, freshness, and compliance. Write reconciliation, drift, and quality SQL on Snowflake layered models (raw, history, silver, and gold), including slowly changing dimensions and merge behavior. Validate Postgre SQL sources with consistent snapshot counts and checks that logical replication kept the expected data. Use logical and physical data models and data contracts to assess downstream impact and set quality coverage. Automate data comparison and reconciliation in Python with pytest, and keep the checks in Git Hub. Trigger pipeline runs in Airflow and read task results into the quality verdict. Investigate quality issues and support remediation with the groups that produce and consume the data. Design failover, outage, and volume tests and judge the evidence, including recovery time and recovery point. The platform team executes destructive and chaos tests. Run read-only checks in pre-production and production. Integrate quality checks with CI/CD on Git Hub Actions or an equivalent tool. Use AWS and Grafana to observe pipeline health, including Cloud Watch metrics, secrets metadata, and container platform state. Check classification, masking, and retention against the stated data rules. Track defects to closure in Jira and keep test cases and results in Test Rail. Provide quality evidence, risks, and readiness input for releases. Use an AI coding assistant to analyze data and author SQL, Python, and quality checks, and review generated output before it is used. Requirements Senior-level data quality engineering experience in ETL testing and data validation. Strong SQL and Snowflake data-modelling experience, including layered raw, history, silver, and gold models, reconciliation and drift queries, and slowly changing dimensions and merge behavior. Experience with logical and physical data models and with assessing the downstream impact of schema and data-contract changes. Experience validating Postgre SQL sources, including consistent snapshot counts and logical replication. Hands-on Python automation for data comparison and reconciliation, using pytest or an equivalent framework. Experience running and reading orchestrated pipelines in Airflow or an equivalent scheduler. Experience validating data movement, transformation, completeness, history, freshness, and compliance from source systems into analytical datasets. Experience diagnosing data quality issues and supporting remediation. Experience integrating data quality checks with CI/CD using Git Hub Actions or equivalent tools. Experience with test management and defect tracking in Test Rail and Jira. Working knowledge of AWS and Grafana for pipeline observation, including Cloud Watch, secrets management, and container platforms. Experience designing resilience tests and judging evidence for failover, outage, volume, and recovery objectives. Working knowledge of data classification, masking, and retention checks. Experience producing data quality metrics, reports, and dashboards. Experience with risk-based testing in Agile or Kanban teams. Hands-on use of AI coding assistants (Cursor, Git Hub Copilot, Claude Code, Codex, or equivalent) to author SQL, Python, and quality checks, with human review of generated output. Ability to communicate clearly with engineering and business stakeholders. Experience providing quality evidence, risks, and readiness input for releases. Nice to have Experience observing Snowflake Openflow or Ni Fi connector state well enough to recognize a stalled load. Experience with custom cross-table data quality checks that publish results for dashboarding. Familiarity with Gen AI, LLMs, and agentic workflows for maintaining data quality checks. Familiarity with RAG and MCP concepts for QE tooling and for generating test data. Knowledge of AI-driven test optimization and coverage analytics (Sea Lights or equivalent). Experience with service virtualization using Wire Mock or an equivalent tool, so checks can run when a dependency is unavailable. Experience specifying and reviewing dbt tests. Developers author those tests.",deep_site_email,en,"Position overview We are looking for a Senior Data QE Engineer with solid experience in ETL testing and data validation, and strong SQL skills. You will design and run data quality tests, validate pipelines end to end…"
+80474ffa861754a4,posted,2026-12-29T00:49:18.337742,24598,https://srilanka.mimusjobs.com/job/mep-project-engineer-ae9a037bfa7f7570/,MEP Project Engineer,Full Time,Bachelor's Degree,1 - 2 Years,"Colombo, Western Province, Sri Lanka","Technology, Information and Internet",2026-11-23,2027-03-29,"📢WE ARE HIRING | MEP ENGINEERAxis Internationalis a dynamic organization specializing in high-quality MEP (Mechanical, Electrical & Plumbing) engineering projects, alongside our growing IT retail distribution network. Due to our rapid expansion, we are looking for an experienced MEP Engineerto manage and coordinate mechanical, electrical, and plumbing works across our project sites, ensuring seamless integration from design through to construction and commissioning.🔹 Core Responsibilities.
+
+• Supervise and coordinate MEP works at project sites.
+
+• Review and interpret MEP drawings, technical specifications, and project requirements.
+
+• Ensure all MEP activities comply with design, quality, and safety standards.
+
+• Monitor site progress and submit daily/weekly reports to Management.
+
+• Coordinate with consultants, clients, subcontractors, and other engineering teams to resolve technical issues.
+
+• Oversee the installation, testing, and commissioning of MEP systems.
+
+• Maintain proper documentation of site activities, inspections, and approvals.
+
+• Identify site-level challenges and propose practical solutions.
+
+• Ensure project milestones and deadlines are achieved within the agreed budget and scope.🔹 Applicant Requirements
+
+• Bachelor's degree or equivalent qualification in MEP Engineering.
+
+• 2–5 years of experience in MEP site engineering and project execution.
+
+• Strong technical knowledge of MEP systems, equipment, and installation standards.
+
+• Ability to read and interpret MEP drawings and technical documents.
+
+• Proficiency in MS Office, Auto CAD, and other project management tools.
+
+• Excellent communication, problem-solving, and coordination skills.
+
+• Ability to liaise effectively with civil, architectural, and other engineering teams.
+
+• Strong leadership qualities and the ability to work under pressure.🔹 What We Offer
+
+• Attractive, merit-based remuneration package.
+
+• Supportive, fast-paced, and collaborative working environment.
+
+• Long-term career growth opportunities within an expanding organization.📩 How to Apply If you believe you have what it takes to become part of our highly motivated, young professional team, we would love to hear from you! Please forward yourupdated CVto:📧 info@axis. com. lk Email Subject: Application for MEP Engineer",usinfo@axis.com.lk,https://lk.linkedin.com/company/axis-international-pvt-ltd,Axis International (Pvt) Ltd,https://axis.com.lk/_astro/axis-mark.BL2awnDY_Z1z2hfz.webp,"Technology, Information and Internet",2011,Privately Held,https://axis.com.lk,"Colombo, Western Province","Axis International (Pvt) Ltd is a Sri Lankan company established in 2012, specialising in Engineering & MEP contracting and IT/ICT/ELV solutions.
+
+Our engineering services include electrical installations, plumbing, and building services works, supporting construction projects through reliable execution and effective coordination. We also supply IT equipment and provide ICT infrastructure solutions, including networking, structured cabling, and ELV-related systems.
+
+With experience across multiple industries and a focus on practical, dependable solutions, we aim to build lasting relationships with clients, contractors, and business partners.
+
+Our Key Areas of Business:
+• Engineering & MEP Contracting
+• Electrical & Plumbing Works
+• IT Equipment Supply
+• ICT Infrastructure & Networking
+• Structured Cabling & ELV Solutions
+
+At Axis International, we are committed to delivering solutions that connect people, systems, and infrastructure.
+
+Axis International - Building Connections. Delivering Solutions.
+Phone: +94 71 435 6356",https://lk.linkedin.com/jobs/view/mep-project-engineer-at-axis-international-pvt-ltd-4505564941,2027-03-29,,MEP Project Engineer,"📢WE ARE HIRING | MEP ENGINEERAxis Internationalis a dynamic organization specializing in high-quality MEP (Mechanical, Electrical & Plumbing) engineering projects, alongside our growing IT retail distribution network. Due to our rapid expansion, we are looking for an experienced MEP Engineerto manage and coordinate mechanical, electrical, and plumbing works across our project sites, ensuring seamless integration from design through to construction and commissioning.🔹 Core Responsibilities.
+• Supervise and coordinate MEP works at project sites.
+• Review and interpret MEP drawings, technical specifications, and project requirements.
+• Ensure all MEP activities comply with design, quality, and safety standards.
+• Monitor site progress and submit daily/weekly reports to Management.
+• Coordinate with consultants, clients, subcontractors, and other engineering teams to resolve technical issues.
+• Oversee the installation, testing, and commissioning of MEP systems.
+• Maintain proper documentation of site activities, inspections, and approvals.
+• Identify site-level challenges and propose practical solutions.
+• Ensure project milestones and deadlines are achieved within the agreed budget and scope.🔹 Applicant Requirements
+• Bachelor's degree or equivalent qualification in MEP Engineering.
+• 2–5 years of experience in MEP site engineering and project execution.
+• Strong technical knowledge of MEP systems, equipment, and installation standards.
+• Ability to read and interpret MEP drawings and technical documents.
+• Proficiency in MS Office, Auto CAD, and other project management tools.
+• Excellent communication, problem-solving, and coordination skills.
+• Ability to liaise effectively with civil, architectural, and other engineering teams.
+• Strong leadership qualities and the ability to work under pressure.🔹 What We Offer
+• Attractive, merit-based remuneration package.
+• Supportive, fast-paced, and collaborative working environment.
+• Long-term career growth opportunities within an expanding organization.📩 How to Apply If you believe you have what it takes to become part of our highly motivated, young professional team, we would love to hear from you! Please forward yourupdated CVto:📧 info@axis. com. lk Email Subject: Application for MEP Engineer",deep_site_email,en,"📢WE ARE HIRING | MEP ENGINEERAxis Internationalis a dynamic organization specializing in high-quality MEP (Mechanical, Electrical & Plumbing) engineering projects, alongside our growing IT retail distribution network…"
